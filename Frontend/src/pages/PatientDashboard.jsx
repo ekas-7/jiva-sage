@@ -14,8 +14,8 @@ const PatientDashboard = () => {
   const [showModal, setShowModal] = useState(false); // State for modal visibility
 
   return (
-    <div className={`min-h-screen relative ${darkMode ? 'bg-gray-900 text-white' : 'bg-gray-100 text-gray-800'}`}>
-      <div className="container mx-auto px-4 py-6">
+    <div className={`min-h-screen relative ${darkMode ? 'bg-gray-900 text-white' : 'bg-[0xFFFFB6C1] text-gray-800'}`}>
+      <div className="container mx-auto px-4 py-6 bg-[#ffdde2] border-radius-5 border-black">
         <div className="flex justify-between items-center mb-6">
           <h1 className="text-2xl font-bold">Patient Dashboard</h1>
           <div className='flex gap-4'>
@@ -33,10 +33,10 @@ const PatientDashboard = () => {
 
         <div className="flex flex-col lg:grid lg:grid-cols-3 gap-6">
           {/* First Row */}
-          <div className="col-span-1">
+          <div className="col-span-1 h-130">
             <PatientProfile darkMode={darkMode} />
           </div>
-          <div className="col-span-2">
+          <div className="col-span-2 h-130">
             <Appointments darkMode={darkMode} />
           </div>
 
