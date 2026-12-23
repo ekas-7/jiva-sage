@@ -11,7 +11,6 @@ export const UserProvider = ({ children }) => {
     const navigate = useNavigate();
 
     const URI = import.meta.env.VITE_HOST_URI; // Replace with actual API URL
-    // const token = "REMOVED"; // Replace with actual user ID
 
     const modelMap = {
         user: "User",

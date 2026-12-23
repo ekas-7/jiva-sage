@@ -46,7 +46,7 @@ class _JivaAssistantState extends State<JivaAssistant> {
   // API settings
   final String _apiUrl =
       'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent';
-  final String _apiKey = 'REMOVED';
+  final String _apiKey = const String.fromEnvironment('GEMINI_API_KEY');
 
   @override
   void initState() {
